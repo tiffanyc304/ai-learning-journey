@@ -1,6 +1,6 @@
 # Tiffany's AI Learning Plan (Living Document)
 
-> **Last updated:** 2026-06-27
+> **Last updated:** 2026-06-27 (evening)
 > **Pace:** ~5–10 hours/week · **Style:** learn by building · **Goal:** explore what AI can build, get hands-on, try different models
 
 This is a *living* plan. Nothing here is fixed. We adjust it every week based on
@@ -39,17 +39,17 @@ progress is motivating, and it tells me how to help you next.
 just removing friction so the fun parts go smoothly.
 
 **Hands-on activities:**
-- [ ] Finish installing Apple's developer tools (a popup appeared when we created
+- [x] Finish installing Apple's developer tools (a popup appeared when we created
       this folder — click **Install** if it's still up; otherwise just ask me and
       I'll trigger it again). This gives you `git` and other essentials.
 - [ ] Take the 5-minute tour: open a file, edit it, and ask me to explain something.
 - [ ] Learn the 3 things you'll use constantly in Cursor:
-  - [ ] **Chat** (talk to me — what you're doing now)
-  - [ ] **How to open this folder** each time (File → Open Recent)
+  - [x] **Chat** (talk to me — what you're doing now)
+  - [x] **How to open this folder** each time (File → Open Recent)
   - [ ] **How to run things** (the terminal — I'll walk you through it)
-- [ ] Create your free accounts if you haven't: you've got GitHub already — nice.
+- [x] Create your free accounts if you haven't: you've got GitHub already — nice.
       Ask me what GitHub is *for* when you're curious.
-- [ ] Write your first entry in `log.md` (just one sentence about today).
+- [x] Write your first entry in `log.md` (just one sentence about today).
 
 **You'll know you're ready to move on when…** you can open this folder, edit a
 file, and ask me a question without feeling lost.
