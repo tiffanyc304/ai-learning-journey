@@ -12,7 +12,7 @@ progress is motivating, and it tells me how to help you next.
 ## How to use this file
 
 - Boxes look like `- [ ]` (not done) and `- [x]` (done). Click into the line and
-  add an `x` between the brackets, or just tell me "I finished ___" and I'll do it.
+add an `x` between the brackets, or just tell me "I finished ___" and I'll do it.
 - Each phase has a **Goal**, **Hands-on activities**, and a **"You'll know you're ready to move on when…"** marker.
 - Don't rush phases. Going deep on one fun project beats skimming five.
 - See the **Weekly check-in** section at the bottom for our update ritual.
@@ -39,17 +39,22 @@ progress is motivating, and it tells me how to help you next.
 just removing friction so the fun parts go smoothly.
 
 **Hands-on activities:**
+
 - [x] Finish installing Apple's developer tools (a popup appeared when we created
-      this folder — click **Install** if it's still up; otherwise just ask me and
-      I'll trigger it again). This gives you `git` and other essentials.
-- [ ] Take the 5-minute tour: open a file, edit it, and ask me to explain something.
+  ```
+  this folder — click **Install** if it's still up; otherwise just ask me and
+  I'll trigger it again). This gives you `git` and other essentials.
+  ```
+- [x] Take the 5-minute tour: open a file, edit it, and ask me to explain something.
 - [ ] Learn the 3 things you'll use constantly in Cursor:
-  - [x] **Chat** (talk to me — what you're doing now)
-  - [x] **How to open this folder** each time (File → Open Recent)
-  - [ ] **How to run things** (the terminal — I'll walk you through it)
+  - [ ] **Chat** (talk to me — what you're doing now)
+  - [ ] **How to open this folder** each time (File → Open Recent)
+  - [x] **How to run things** (the terminal — I'll walk you through it)
 - [x] Create your free accounts if you haven't: you've got GitHub already — nice.
-      Ask me what GitHub is *for* when you're curious.
-- [x] Write your first entry in `log.md` (just one sentence about today).
+  ```
+  Ask me what GitHub is *for* when you're curious.
+  ```
+- [ ] Write your first entry in `log.md` (just one sentence about today).
 
 **You'll know you're ready to move on when…** you can open this folder, edit a
 file, and ask me a question without feeling lost.
@@ -63,16 +68,27 @@ what each is like. The aim is *discovery*, not mastery. We'll do these together,
 step by step, and I'll explain the "why" as we go.
 
 **Sampler projects (we'll pick a couple to start — all beginner-friendly):**
+
 - [ ] **A personal web page** — your name, a few things about you, a photo.
-      (Tastes like: websites & design.)
+  ```
+  (Tastes like: websites & design.)
+  ```
 - [ ] **A tiny automation** — e.g. rename a folder of files, or organize photos.
-      (Tastes like: scripts that save you time.)
+  ```
+  (Tastes like: scripts that save you time.)
+  ```
 - [ ] **A mini data project** — turn a small spreadsheet into a chart.
-      (Tastes like: data & insights.)
+  ```
+  (Tastes like: data & insights.)
+  ```
 - [ ] **A simple AI tool** — a chatbot or "ask-me-anything" helper.
-      (Tastes like: building *with* AI models.)
+  ```
+  (Tastes like: building *with* AI models.)
+  ```
 - [ ] **Something creative** — a tiny game or a generative art doodle.
-      (Tastes like: creative coding.)
+  ```
+  (Tastes like: creative coding.)
+  ```
 
 **As you finish each, jot in `log.md`:** Did I enjoy it? Would I want more of this?
 
@@ -87,6 +103,7 @@ have a gut sense of which 1–2 directions you'd like to go deeper on.
 actually care about — something you'd show a friend.
 
 **Hands-on activities:**
+
 - [ ] Decide your direction (we'll talk it through).
 - [ ] Define a small but real project together (we'll keep scope friendly).
 - [ ] Build it in stages, checking in at each milestone.
@@ -107,11 +124,16 @@ proud of, saved on GitHub.
 compare models* so you can pick the right tool for a job.
 
 **Hands-on activities:**
+
 - [ ] Learn what "models" are and why there are many (fast vs. smart vs. cheap).
 - [ ] Run the **same task across different models** and compare results
-      (see the Model Testing Lab below).
+  ```
+  (see the Model Testing Lab below).
+  ```
 - [ ] Try newer AI features as they come up: longer reasoning, image generation,
-      tools/agents, etc. — I'll introduce these one at a time.
+  ```
+  tools/agents, etc. — I'll introduce these one at a time.
+  ```
 - [ ] Build one project that *uses* an AI model as part of how it works.
 - [ ] Reflect: when would you reach for which model? Write your own cheat-sheet.
 
@@ -134,6 +156,7 @@ Winner for this task:
 ```
 
 Ideas for tasks to test models on (start simple):
+
 - [ ] Explain a tricky concept simply
 - [ ] Write a short poem or story
 - [ ] Help debug a small piece of code
@@ -146,7 +169,7 @@ Ideas for tasks to test models on (start simple):
 
 Drop any idea here so we don't lose it. No commitment.
 
-- [ ] _(your ideas go here — tell me anytime)_
+- [ ] *(your ideas go here — tell me anytime)*
 
 ---
 
@@ -164,6 +187,7 @@ Weekly check-in:
 ```
 
 I'll then:
+
 1. Update your checkboxes and profile above.
 2. Adjust upcoming phases to match your energy and interests.
 3. Add a dated entry to the **Update Log** below so we can see how far you've come.
@@ -174,6 +198,9 @@ You can also just say **"let's adjust the plan"** anytime — no need to wait fo
 
 ## Update Log
 
-| Date       | What changed / what we decided |
-|------------|--------------------------------|
+
+| Date       | What changed / what we decided                                                                                                                     |
+| ---------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
 | 2026-06-27 | Created the plan. Tiffany is brand new to coding, ~5–10 hrs/week, learns by building, exploring directions before committing. Starting at Phase 0. |
+
+
